@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install *)",
+      "Bash(npx tsc *)",
+      "Bash(npm run *)",
+      "Bash(node dist/cli.js jobs list)",
+      "Bash(node dist/cli.js companies list)",
+      "Bash(node dist/cli.js scan --help)",
+      "Bash(gh auth *)",
+      "Bash(node dist/cli.js --help)",
+      "Bash(node dist/cli.js jobs --help)",
+      "Bash(node dist/cli.js companies --help)"
+    ]
+  }
+}

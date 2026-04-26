@@ -1,0 +1,10 @@
+[
+  { "name": "Stripe",     "greenhouse": "stripe",     "lever": null,        "ashby": null },
+  { "name": "Linear",     "greenhouse": null,          "lever": "linear",    "ashby": null },
+  { "name": "Vercel",     "greenhouse": null,          "lever": "vercel",    "ashby": null },
+  { "name": "Anthropic",  "greenhouse": "anthropic",   "lever": null,        "ashby": null },
+  { "name": "Notion",     "greenhouse": null,          "lever": "notion",    "ashby": null },
+  { "name": "Figma",      "greenhouse": "figma",       "lever": null,        "ashby": null },
+  { "name": "Retool",     "greenhouse": null,          "lever": null,        "ashby": "retool" },
+  { "name": "PlanetScale","greenhouse": null,          "lever": null,        "ashby": "planetscale" }
+]
